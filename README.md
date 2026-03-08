@@ -4,7 +4,7 @@
 
 ## 目录约定
 
-- `openclaw-watchdog/`：`OpenClaw 安全卫士`，系统健康巡检与 dashboard skill
+- `openclaw-safety-guard/`：`OpenClaw 安全卫士`，系统健康巡检与 dashboard skill（内部源名仍为 `openclaw-watchdog`）
 
 后续新的可共享 skill 也直接放在仓库根目录下，与 `openclaw-watchdog/` 平级。
 
@@ -26,7 +26,7 @@ bash scripts/sync-skill.sh openclaw-watchdog
 脚本会自动在 `workspace-*/skills/` 下查找同名 skill；若有多个候选，也可以手动指定精确源目录：
 
 ```bash
-SOURCE_SKILL="/path/to/openclaw-work/.openclaw/workspace-techops/skills/openclaw-watchdog" bash scripts/sync-skill.sh openclaw-watchdog
+SOURCE_SKILL="/path/to/openclaw-work/.openclaw/workspace-techops/skills/openclaw-watchdog" TARGET_SLUG="openclaw-safety-guard" bash scripts/sync-skill.sh openclaw-watchdog
 ```
 
 ## 后续建议

@@ -13,7 +13,17 @@ SKILL_NAME="$1"
 REPO_ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 WORKSPACE_ROOT="${WORKSPACE_ROOT:-$REPO_ROOT/../openclaw-work/.openclaw}"
 SOURCE_SKILL="${SOURCE_SKILL:-}"
-TARGET_SKILL="$REPO_ROOT/$SKILL_NAME"
+TARGET_SLUG="${TARGET_SLUG:-}"
+
+if [ -z "$TARGET_SLUG" ] && [ "$SKILL_NAME" = "openclaw-watchdog" ]; then
+  TARGET_SLUG="openclaw-safety-guard"
+fi
+
+if [ -z "$TARGET_SLUG" ]; then
+  TARGET_SLUG="$SKILL_NAME"
+fi
+
+TARGET_SKILL="$REPO_ROOT/$TARGET_SLUG"
 
 if [ -z "$SOURCE_SKILL" ]; then
   MATCHES=( "$WORKSPACE_ROOT"/workspace-*/skills/"$SKILL_NAME" )
