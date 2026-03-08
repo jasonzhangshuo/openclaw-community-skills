@@ -1,6 +1,6 @@
-# OpenClaw 安全卫士（openclaw-watchdog）🛡️
+# OpenClaw 安全卫士（openclaw-safety-guard）🛡️
 
-OpenClaw 安全卫士是 `openclaw-watchdog` 的对外发布名。它是 OpenClaw 项目全链路健康监控工具，默认工作日自动扫描 7 个维度，生成本地 dashboard 和 JSON 日志，并通过飞书私信发送简报。即使没有 Cursor，也可以直接看 dashboard、下载 JSON、交给本地编辑器或后续 fix 流程处理。
+OpenClaw 安全卫士的 Clawhub 发布 slug 为 `openclaw-safety-guard`，内部技术代号仍为 `openclaw-watchdog`。它是 OpenClaw 项目全链路健康监控工具，默认工作日自动扫描 7 个维度，生成本地 dashboard 和 JSON 日志，并通过飞书私信发送简报。即使没有 Cursor，也可以直接看 dashboard、下载 JSON、交给本地编辑器或后续 fix 流程处理。
 
 ## 扫描维度
 
@@ -25,13 +25,13 @@ OpenClaw 安全卫士是 `openclaw-watchdog` 的对外发布名。它是 OpenCla
 ### 安装命令（在飞书对 Agent 说）
 
 ```
-帮我安装 openclaw-watchdog
+帮我安装 openclaw-safety-guard
 ```
 
 Agent 会执行：
 
 ```bash
-clawhub install openclaw-watchdog
+clawhub install openclaw-safety-guard
 python3 {baseDir}/scripts/setup.py --receive_id <你的 Feishu open_id>
 ```
 
@@ -111,13 +111,13 @@ dashboard Header 提供 JSON 下载入口：
 Tell your OpenClaw agent in Feishu:
 
 ```
-Please install openclaw-watchdog
+Please install openclaw-safety-guard
 ```
 
 The agent will run:
 
 ```bash
-clawhub install openclaw-watchdog
+clawhub install openclaw-safety-guard
 python3 {baseDir}/scripts/setup.py --receive_id <your Feishu open_id>
 ```
 

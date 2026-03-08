@@ -1,6 +1,6 @@
 ---
-name: openclaw-watchdog
-description: "OpenClaw 安全卫士（openclaw-watchdog）：默认工作日 10:00 自动扫描 7 个维度（安全、记忆、心跳、定时任务、共享文件、通讯、代码规范），生成健康评分和可视化 Dashboard，通过飞书私信发送报告；没有 Cursor 也可直接看 dashboard 和下载 JSON。用户说「体检」「生成健康大盘」「跑安全检查」时手动触发。"
+name: openclaw-safety-guard
+description: "OpenClaw 安全卫士（发布 slug：openclaw-safety-guard，内部代号：openclaw-watchdog）：默认工作日 10:00 自动扫描 7 个维度（安全、记忆、心跳、定时任务、共享文件、通讯、代码规范），生成健康评分和可视化 Dashboard，通过飞书私信发送报告；没有 Cursor 也可直接看 dashboard 和下载 JSON。用户说「体检」「生成健康大盘」「跑安全检查」时手动触发。"
 metadata:
   clawdbot:
     emoji: "🛡️"
@@ -10,14 +10,14 @@ metadata:
     primaryEnv: FEISHU_APP_ID
 ---
 
-# OpenClaw 安全卫士（openclaw-watchdog）
+# OpenClaw 安全卫士（openclaw-safety-guard）
 
-OpenClaw 安全卫士是 `openclaw-watchdog` 的对外发布名。它是 OpenClaw 项目全链路健康监控工具，默认工作日自动扫描 7 个维度，生成评分和可视化 Dashboard，通过飞书发送报告。没有 Cursor 也可以直接查看 dashboard 和下载 JSON 日志。
+OpenClaw 安全卫士的 Clawhub 发布 slug 为 `openclaw-safety-guard`，内部技术代号仍为 `openclaw-watchdog`。它是 OpenClaw 项目全链路健康监控工具，默认工作日自动扫描 7 个维度，生成评分和可视化 Dashboard，通过飞书发送报告。没有 Cursor 也可以直接查看 dashboard 和下载 JSON 日志。
 
 ## 安装（clawhub）
 
 ```bash
-clawhub install openclaw-watchdog
+clawhub install openclaw-safety-guard
 ```
 
 安装完成后，Agent 立即执行 post-install 初始化：
