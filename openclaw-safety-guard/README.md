@@ -22,6 +22,27 @@ OpenClaw 安全卫士的 Clawhub 发布 slug 为 `openclaw-safety-guard`，内�
 2. `FEISHU_APP_ID` 和 `FEISHU_APP_SECRET` 已配置在 Gateway plist 的 `EnvironmentVariables` 中
 3. 本机已安装 `node`（首次 build frontend 需要）
 
+### Mac 一键安装（适合同事本地装，不想找隐藏目录）
+
+如果你已经拿到这个仓库压缩包，不想自己去找 `~/.openclaw`，直接双击仓库根目录里的：
+
+```bash
+install-openclaw-safety-guard.command
+```
+
+安装器会自动：
+
+1. 扫描这台 Mac 上的 OpenClaw 项目
+2. 让你选择要安装到哪一个 workspace
+3. 把 `openclaw-safety-guard` 复制到正确的 `skills/` 目录
+4. 打开安装结果目录，并提示下一步初始化方式
+
+如果你更习惯终端，也可以这样运行：
+
+```bash
+bash install-openclaw-safety-guard.command /你的/OpenClaw项目路径 techops
+```
+
 ### 安装命令（在飞书对 Agent 说）
 
 ```
